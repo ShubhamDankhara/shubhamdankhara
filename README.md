@@ -1,16 +1,15 @@
-## Hi there 👋
+![Shubham Dankhara, Backend Developer](assets/profile-banner.jpg)
 
-<!--
-**ShubhamDankhara/shubhamdankhara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a backend developer at **Webito** in Surat, India, with over five years of software development experience. I build APIs and the services that power web applications.
 
-Here are some ideas to get you started:
+[Connect on LinkedIn](https://www.linkedin.com/in/shubham-dankhara/) · [Browse my repositories](https://github.com/ShubhamDankhara?tab=repositories)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+| Area | Technologies |
+| --- | --- |
+| Backend and APIs | Node.js, Express.js, PHP |
+| Databases and storage | MongoDB, Amazon S3 |
+| Web and mobile | React, Android |
+
+Before Webito, I worked in software engineering at **Conversios** and held earlier roles in PHP and Android development.
